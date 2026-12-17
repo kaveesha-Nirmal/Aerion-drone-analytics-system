@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationIcon>Assets\AERION.ico</ApplicationIcon>
+    <AssemblyName>AERION.WinForms</AssemblyName>
+    <RootNamespace>AERION.WinForms</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="Assets\*.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <!-- Conventional form designer metadata -->
+  <ItemGroup>
+    <Compile Update="Forms\AnalyticsForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\AnalyticsForm.Designer.cs"><DependentUpon>AnalyticsForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\AnalyticsForm.resx"><DependentUpon>AnalyticsForm.cs</DependentUpon><SubType>Designer</SubType></EmbeddedResource>
+    <Compile Update="Forms\CustomerForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\CustomerForm.Designer.cs"><DependentUpon>CustomerForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\CustomerForm.resx"><DependentUpon>CustomerForm.cs</DependentUpon><SubType>Designer</SubType></EmbeddedResource>
+    <Compile Update="Forms\DashboardForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\DashboardForm.Designer.cs"><DependentUpon>DashboardForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\DashboardForm.resx"><DependentUpon>DashboardForm.cs</DependentUpon><SubType>Designer</SubType></EmbeddedResource>
+    <Compile Update="Forms\LoginForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\LoginForm.Designer.cs"><DependentUpon>LoginForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\LoginForm.resx"><DependentUpon>LoginForm.cs</DependentUpon><SubType>Designer</SubType></EmbeddedResource>
+    <Compile Update="Forms\MaintenanceForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\MaintenanceForm.Designer.cs"><DependentUpon>MaintenanceForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\MaintenanceForm.resx"><DependentUpon>MaintenanceForm.cs</DependentUpon><SubType>Designer</SubType></EmbeddedResource>
+    <Compile Update="Forms\ReportsForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\ReportsForm.Designer.cs"><DependentUpon>ReportsForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\ReportsForm.resx"><DependentUpon>ReportsForm.cs</DependentUpon><SubType>Designer</SubType></EmbeddedResource>
+    <Compile Update="Forms\SalesForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\SalesForm.Designer.cs"><DependentUpon>SalesForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\SalesForm.resx"><DependentUpon>SalesForm.cs</DependentUpon><SubType>Designer</SubType></EmbeddedResource>
+  </ItemGroup>
+</Project>

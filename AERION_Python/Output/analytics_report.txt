@@ -1,0 +1,30 @@
+AERION Drone Analytics Report
+Perceptoner Defence Systems
+
+Dataset Records: 1000
+Total Sales Volume: 5,068,018
+Average Customer Rating: 4.44
+Top Selling Model: PD-100
+Top Sales Region: North America
+High Attention Records: 400
+
+Customer Rating Segments
+Needs Attention: 395
+Satisfied: 345
+Highly Satisfied: 260
+
+Maintenance Screening
+High Attention: 400
+Inspection Recommended: 401
+Normal: 199
+
+Sales Regression Model: Linear Regression
+Sales Model R2: -0.0161
+Maintenance Classification Model: K-Nearest Neighbors
+Maintenance Model F1: 0.3311
+
+Business Insights
+Review sales volume patterns by drone model and region.
+Use customer ratings to prioritise customer feedback reviews.
+Use maintenance screening for inspection prioritisation.
+Use predictive model outputs for experimental analysis only.

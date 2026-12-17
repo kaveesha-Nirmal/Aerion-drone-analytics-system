@@ -1,0 +1,10 @@
+Status=SUCCESS
+AttentionLevel=Normal
+RiskScore=0
+RiskFactors=No screening flags
+Recommendation=Continue routine monitoring
+HistoryPrediction=Less frequent
+HistoryProbability=0.8
+Model=K-Nearest Neighbors
+ModelF1=0.3311
+AssessmentType=Illustrative screening and historical classification

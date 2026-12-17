@@ -1,0 +1,11 @@
+Status=SUCCESS
+Records=1000
+TotalSalesVolume=5068018
+AverageSalesVolume=5068.02
+AverageRating=4.44
+DroneModels=3
+Regions=3
+HighAttention=400
+TopModel=PD-100
+TopRegion=North America
+SaleDates=5

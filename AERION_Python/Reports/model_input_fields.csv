@@ -1,0 +1,11 @@
+Module,Input Field
+Sales Prediction,Model
+Sales Prediction,Customer_Rating
+Sales Prediction,Maintenance_Count
+Sales Prediction,Flight_Hours
+Sales Prediction,Battery_Cycles
+Sales Prediction,Max_Engine_Temp
+Maintenance History Classification,Model
+Maintenance History Classification,Flight_Hours
+Maintenance History Classification,Battery_Cycles
+Maintenance History Classification,Max_Engine_Temp

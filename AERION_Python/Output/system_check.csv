@@ -1,0 +1,17 @@
+Test,Passed
+drone_processed.csv,True
+dashboard_summary.csv,True
+sales_by_model.csv,True
+sales_by_region.csv,True
+sales_by_date.csv,True
+maintenance_summary.csv,True
+customer_segments.csv,True
+sales_pipeline.joblib,True
+maintenance_pipeline.joblib,True
+sales_model_metrics.csv,True
+maintenance_model_metrics.csv,True
+Record count,True
+Total sales,True
+Customer segment total,True
+Sales model prediction,True
+Maintenance model prediction,True

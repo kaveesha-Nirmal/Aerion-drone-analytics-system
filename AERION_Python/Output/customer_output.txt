@@ -1,0 +1,6 @@
+Status=SUCCESS
+CustomerRating=4.6
+CustomerSegment=Satisfied
+Description=Positive customer feedback
+SegmentRecords=345
+SegmentType=Rating based classification

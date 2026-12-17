@@ -1,0 +1,7 @@
+Status=SUCCESS
+PredictedSalesVolume=5386.02
+Model=Linear Regression
+RMSE=2908.69
+R2=-0.0161
+TopFeatures=Max_Engine_Temp, Flight_Hours, Customer_Rating
+PredictionType=Experimental sales volume estimate
